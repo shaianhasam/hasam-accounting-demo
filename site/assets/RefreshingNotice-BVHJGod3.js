@@ -1,0 +1,1 @@
+import{u as r,j as s}from"./index-5fSZ6uYs.js";function o(){const{t:e}=r();return s.jsx("p",{role:"status",className:"rounded-xl border border-border bg-field px-4 py-2 text-sm text-secondary",children:e("viewUnverified")})}export{o as R};
